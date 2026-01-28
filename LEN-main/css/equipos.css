@@ -1,0 +1,228 @@
+body{
+    background-color: #1a1a1a;
+}
+
+
+header {
+  position: relative;       
+  padding: 20px;
+  color: beige;
+  display: flex;
+  align-items: center;      
+}
+
+header h1 {
+  position: absolute;       
+  left: 50%;
+  transform: translateX(-50%);
+  margin: 0;
+}
+
+.volver {
+
+  color: #fff;
+  border: 1px solid #e60012;
+  border-radius: 10px;
+  padding: 10px 20px;
+  font-weight: bold;
+  text-transform: uppercase;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: 0.3s;
+  text-decoration: none;
+}
+
+.volver:hover {
+
+  background: #e60012;
+  box-shadow: 0 0 10px #e60012;
+  transform: scale(1.05);
+}
+
+
+.volver span {
+  font-size: 18px;
+}
+
+.ver-sailkapena {
+
+  display: block;               
+  width: max-content;           
+  margin: 40px auto;            
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 12px 24px;
+  border-radius: 10px;
+  transition: 0.3s;
+  border: 1px solid #e60012;
+  border-radius: 10px;
+}
+
+.ver-sailkapena:hover {
+
+  background: #ff1a30;
+  transform: scale(1.05);
+  
+}
+
+.introduccion {
+    text-align: center;
+    color: #fff;
+    margin: 20px;
+    font-size: 1.2em;
+}
+
+.equipos-container {
+    display: flex;
+    flex-wrap: wrap; 
+    gap: 35px; 
+    justify-content: center;
+    padding: 20px;
+}
+
+
+.equipo-card {
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+    width: 200px;
+    height: 200px; 
+    text-align: center;
+    padding: 15px;
+    border: 2px solid #333; 
+    border-radius: 8px; 
+    background-color: #1a1a1a; 
+    color: #fff; 
+    transition: transform 0.3s, box-shadow 0.3s; 
+}
+
+
+.equipo-card:hover {
+    transform: translateY(-5px);
+}
+
+#faze:hover{
+
+    box-shadow: 0 10px 20px rgb(223, 7, 7);
+}
+
+#g2:hover{
+
+    box-shadow: 0 10px 20px rgb(243, 158, 0);
+
+}
+
+#falcons:hover{
+
+    box-shadow: 0 10px 20px rgb(0, 255, 115);
+}
+
+#vitality:hover{
+
+    box-shadow: 0 10px 20px rgb(240, 236, 0);
+}
+
+#navi:hover{
+
+    box-shadow: 0 10px 20px rgb(238, 255, 3);
+}
+
+#fnatic:hover{
+
+    box-shadow: 0 10px 20px rgba(255, 153, 0, 0.986);
+}
+
+#furia:hover{
+
+    box-shadow: 0 10px 20px rgba(2, 245, 22, 0.986);
+}
+
+#mongolz:hover{
+
+    box-shadow: 0 10px 20px rgb(255, 192, 19);
+}
+
+
+
+.logo-equipo {
+    width: 180px;
+    height: 180px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+.nombre-equipo {
+    font-size: 1.1em;
+    font-weight: bold;
+    margin: 0;
+    text-transform: uppercase;
+    display: flex;         
+    align-items: center; 
+
+}
+
+.usa {
+    width: 16px;
+    height: 12px;
+    border-radius: 2px; 
+    border: 1px solid rgba(255, 255, 255, 0.3); 
+}
+
+
+.ucrania {
+    width: 16px;
+    height: 12px;
+    border-radius: 2px; 
+    border: 1px solid rgba(255, 255, 255, 0.3); 
+}
+
+.alemania {
+
+    width: 16px;
+    height: 12px;
+    border-radius: 2px; 
+    border: 1px solid rgba(255, 255, 255, 0.3); 
+}
+
+.francia{
+
+    width: 16px;
+    height: 12px; 
+    border-radius: 2px; 
+    border: 1px solid rgba(255, 255, 255, 0.3); 
+}
+
+.reinounido{
+
+    width: 16px;
+    height: 12px;
+    border-radius: 2px; 
+    border: 1px solid rgba(255, 255, 255, 0.3); 
+}
+
+.brasil{
+
+    width: 16px; 
+    height: 12px; 
+    border-radius: 2px; 
+    border: 1px solid rgba(255, 255, 255, 0.3); 
+}
+
+.arabiasaudi{
+
+    width: 16px; 
+    height: 12px; 
+    border-radius: 2px; 
+    border: 1px solid rgba(255, 255, 255, 0.3); 
+}
+
+.mongolia{
+
+    width: 16px; 
+    height: 12px; 
+    border-radius: 2px; 
+    border: 1px solid rgba(255, 255, 255, 0.3); 
+}
